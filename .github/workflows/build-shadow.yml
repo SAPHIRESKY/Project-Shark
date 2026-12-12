@@ -3,37 +3,39 @@ name: Build Shadow Launcher
 on:
   workflow_dispatch:
 
-permissions:
-  contents: read
-
 jobs:
   build:
     runs-on: windows-latest
 
-    defaults:
-      run:
-        working-directory: gui
-
     steps:
-      - name: Download source
-        uses: actions/checkout@v4
+      
+name: Download source
+      uses: actions/checkout@v5
 
-      - name: Install Flutter
-        uses: subosito/flutter-action@v2
-        with:
-          channel: stable
+      
+name: Fix missing unzip
+      shell: pwsh
+      run: |
+        choco install unzip -y"C:\ProgramData\chocolatey\bin" >> $env:GITHUB_PATH
 
-      - name: Enable Windows
-        run: flutter config --enable-windows-desktop
+      
+name: Install Flutter
+      uses: subosito/flutter-action@v2
+      with:
+        channel: stable
+        architecture: x64
 
-      - name: Install dependencies
-        run: flutter pub get
+      
+name: Install dependencies
+      run: flutter pub get
 
-      - name: Build Shadow Launcher
-        run: flutter build windows --release
+      
+name: Build Shadow Launcher
+      run: flutter build windows --release
 
-      - name: Upload Shadow Launcher
-        uses: actions/upload-artifact@v4
-        with:
-          name: Shadow-Launcher-V2
-          path: gui/build/windows/x64/runner/Release/
+      
+name: Upload Launcher
+      uses: actions/upload-artifact@v4
+      with:
+        name: Shadow-Launcher
+        path: build/windows/x64/runner/Release/
