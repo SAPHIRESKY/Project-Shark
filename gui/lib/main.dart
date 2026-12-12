@@ -70,7 +70,7 @@ Future<void> _startApp() async {
     );
     await runCatching(
         callable: () => localNotifier.setup(
-            appName: 'PEBBIL',
+            appName: 'Project Shark',
             shortcutPolicy: ShortcutPolicy.ignore
         ),
         errorFormatter: (error) => "Cannot create installation directory: $error"
@@ -202,32 +202,32 @@ class _RebootApplicationState extends State<RebootApplication> {
       supportedLocales: AppLocalizations.supportedLocales,
       themeMode: ThemeMode.dark,
       debugShowCheckedModeBanner: false,
-      color: _pinkAccent,
+      color: _redAccent,
       darkTheme: _createTheme(),
       theme: _createTheme(),
       home: const RebootPager()
   ));
 
-  static final AccentColor _pinkAccent = AccentColor('normal', {
-    'lightest': Color(0xFFFFEEF5),
-    'lighter': Color(0xFFFFC5DA),
-    'light': Color(0xFFFF8DB9),
-    'normal': Color(0xFFFF4F9A),
-    'dark': Color(0xFFE52E7D),
-    'darker': Color(0xFFB91C5D),
-    'darkest': Color(0xFF790B3B)
+  static final AccentColor _redAccent = AccentColor('normal', {
+    'lightest': Color(0xFFFFE8E8),
+    'lighter': Color(0xFFFFB8B8),
+    'light': Color(0xFFFF8585),
+    'normal': Color(0xFFFF3030),
+    'dark': Color(0xFFE51F1F),
+    'darker': Color(0xFFB81414),
+    'darkest': Color(0xFF760B0B)
   });
 
   FluentThemeData _createTheme() => FluentThemeData(
       brightness: Brightness.dark,
-      accentColor: _pinkAccent,
+      accentColor: _redAccent,
       visualDensity: VisualDensity.standard,
       scaffoldBackgroundColor: const Color(0xFF09080B),
       micaBackgroundColor: const Color(0xFF09080B),
       acrylicFallbackColor: const Color(0xFF09080B),
       buttonTheme: ButtonThemeData(
         defaultButtonStyle: ButtonStyle(
-          backgroundColor: WidgetStateProperty.all(_pinkAccent),
+          backgroundColor: WidgetStateProperty.all(_redAccent),
           foregroundColor: WidgetStateProperty.all(Colors.white),
         ),
       ),

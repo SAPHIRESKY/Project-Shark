@@ -385,7 +385,7 @@ class _RebootPagerState extends State<RebootPager> with WindowListener, Automati
           decoration: BoxDecoration(
             color: const Color(0xFF111014),
             borderRadius: BorderRadius.circular(14),
-            border: Border.all(color: const Color(0x22FF4F9A)),
+            border: Border.all(color: const Color(0x22FF3030)),
           ),
           child: Row(
             children: [
@@ -394,7 +394,7 @@ class _RebootPagerState extends State<RebootPager> with WindowListener, Automati
                 height: 42,
                 alignment: Alignment.center,
                 decoration: BoxDecoration(
-                  color: const Color(0x33FF4F9A),
+                  color: const Color(0x33FF3030),
                   borderRadius: BorderRadius.circular(12),
                 ),
                 child: SizedBox.square(
@@ -409,7 +409,7 @@ class _RebootPagerState extends State<RebootPager> with WindowListener, Automati
                   mainAxisSize: MainAxisSize.min,
                   children: [
                     Text(
-                      "PEBBIL  /  LAUNCHER",
+                      "Project Shark  /  LAUNCHER",
                       style: TextStyle(
                         color: inactiveColor,
                         fontSize: 10,
@@ -477,7 +477,7 @@ class _RebootPagerState extends State<RebootPager> with WindowListener, Automati
     decoration: BoxDecoration(
       color: const Color(0xFF111014),
       border: Border(
-        right: BorderSide(color: const Color(0xFFFF4F9A).withOpacity(0.18)),
+        right: BorderSide(color: const Color(0xFFFF3030).withOpacity(0.18)),
       ),
     ),
     child: Column(
@@ -509,22 +509,23 @@ class _RebootPagerState extends State<RebootPager> with WindowListener, Automati
           height: 42,
           alignment: Alignment.center,
           decoration: BoxDecoration(
-            color: const Color(0xFFFF4F9A),
+            color: const Color(0xFFFF3030),
             borderRadius: BorderRadius.circular(13),
             boxShadow: [
               BoxShadow(
-                color: const Color(0xFFFF4F9A).withOpacity(0.25),
+                color: const Color(0xFFFF3030).withOpacity(0.25),
                 blurRadius: 16,
                 offset: const Offset(0, 5),
               ),
             ],
           ),
-          child: const Text(
-            "P",
-            style: TextStyle(
-              color: Colors.white,
-              fontSize: 24,
-              fontWeight: FontWeight.w800,
+          child: ClipRRect(
+            borderRadius: BorderRadius.circular(13),
+            child: Image.asset(
+              "assets/icons/project_shark.png",
+              width: 42,
+              height: 42,
+              fit: BoxFit.cover,
             ),
           ),
         ),
@@ -533,7 +534,7 @@ class _RebootPagerState extends State<RebootPager> with WindowListener, Automati
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             const Text(
-              "PEBBIL",
+              "Project Shark",
               style: TextStyle(
                 fontSize: 16,
                 fontWeight: FontWeight.w800,
@@ -616,7 +617,7 @@ class _RebootPagerState extends State<RebootPager> with WindowListener, Automati
           height: 42,
           decoration: BoxDecoration(
               color: pageIndex.value == index
-                  ? const Color(0x33FF4F9A)
+                  ? const Color(0x33FF3030)
                   : ButtonThemeData.uncheckedInputColor(
                       FluentTheme.of(context),
                       states,

@@ -1,10 +1,10 @@
-![PEBBIL](https://i.ibb.co/nsKTQYh2/6f41b04f-331a-4ff3-876b-3c9509815832.png)
+![Project Shark](https://i.ibb.co/jPbSZFz1/Logo.png)
 
-# PEBBIL
+# Project Shark
 
 ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/Auties00/Reboot-Launcher/total)
 
-PEBBIL GUI and CLI launcher for [Project Reboot](https://github.com/Milxnor/Project-Reboot-3.0/)
+Project Shark GUI and CLI launcher for [Project Reboot](https://github.com/Milxnor/Project-Reboot-3.0/)
 
 Join our [Discord](https://discord.gg/rebootmp)
 
